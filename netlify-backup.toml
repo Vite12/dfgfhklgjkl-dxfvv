@@ -1,0 +1,14 @@
+# Backup Netlify configuration - use if main one fails
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Redirect all routes to index.html for React SPA routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
